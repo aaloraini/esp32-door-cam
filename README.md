@@ -48,7 +48,7 @@ The camera, microSD card and LEDs are on the ESP32-S3 board itself and need no w
 |---|---|
 | `door_cam/` | The firmware (Arduino sketch) |
 | `tools/rf_learn/` | Setup tool: prints the codes your 433MHz sensor sends |
-| `docs/` | Hardware diagram and the script that draws it (`diagram.py`) |
+| `docs/` | Hardware diagram (PNG and SVG) |
 
 ## Setup
 
