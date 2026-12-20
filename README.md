@@ -92,11 +92,6 @@ A silent heartbeat message is sent every 6 hours so you know it is still running
 - **Power quality matters.** The first RXB6 died after being powered from an extension strip with a loose, arcing terminal. Use a branded adapter and keep the decoupling capacitors.
 - **A battery backup for the camera alone doesn't keep alerts flowing** during a power cut, because the Wi-Fi router goes down too. A mini DC UPS that powers both solves it.
 
-## Roadmap
-
-- [ ] Learn and use the vibration (knock) code
-- [ ] Receiver health check with a Telegram warning
-- [ ] Offline catch-up: upload photos taken while Wi-Fi was down
 
 ## License
 
