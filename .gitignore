@@ -1,0 +1,26 @@
+# Credentials: never commit these
+secrets.h
+
+# Old versions, kept locally only
+archive/
+
+# macOS
+.DS_Store
+._*
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python (docs/diagram.py)
+__pycache__/
+*.pyc
